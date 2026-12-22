@@ -1,4 +1,4 @@
-# Banafsaj Gifts
+# Django E-Commerce Portfolio
 
 **Full-stack e-commerce case study · Python, Django, JavaScript, SQLite**
 
@@ -78,7 +78,7 @@ The private Django suite passed **32 tests** locally. Coverage includes duplicat
 
 ## العربية
 
-### متجر بنفسج للهدايا
+### متجر إلكتروني للهدايا باستخدام Django
 
 دراسة حالة لمشروع متكامل مبني باستخدام Django وJavaScript. يتصفح العميل الهدايا بالعربية أو الإنجليزية، ويضيف رسالة ويختار التوصيل أو الاستلام من المتجر. يتابع طلبه عبر رابط خاص دون إنشاء حساب. يدير الموظفون المنتجات والمخزون والفواتير وحالات الطلب من لوحة الإدارة.
 
